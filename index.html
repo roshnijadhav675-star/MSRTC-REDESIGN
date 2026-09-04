@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MSRTC — Book your bus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="info-strip">
+    <span><strong data-en="Toll free:" data-hi="टोल फ्री:" data-mr="टोल फ्री:">Toll free:</strong> 1800 22 1250</span>
+    <span class="divider">|</span>
+    <span><strong data-en="Student helpline:" data-hi="छात्र हेल्पलाइन:" data-mr="विद्यार्थी हेल्पलाईन:">Student helpline:</strong> 1800 22 1251</span>
+  </div>
+
+  <header class="navbar">
+    <div class="navbar__brand">
+      <div>
+        <p class="navbar__title">MSRTC</p>
+        <p class="navbar__subtitle" data-en="Maharashtra State Road Transport" data-hi="महाराष्ट्र राज्य सड़क परिवहन" data-mr="महाराष्ट्र राज्य मार्ग परिवहन">Maharashtra State Road Transport</p>
+      </div>
+    </div>
+    <nav class="navbar__links">
+      <a href="#" data-en="Home" data-hi="होम" data-mr="मुख्यपृष्ठ">Home</a>
+      <a href="#" data-en="Track bus" data-hi="बस ट्रैक करें" data-mr="बस ट्रॅक करा">Track bus</a>
+      <a href="#" data-en="Timetable" data-hi="समय सारणी" data-mr="वेळापत्रक">Timetable</a>
+      <a href="#complaints" data-en="Help" data-hi="सहायता" data-mr="मदत">Help</a>
+    </nav>
+    <div class="navbar__right">
+      <button class="lang-btn" id="langBtn" aria-label="Change language">English</button>
+      <button class="navbar__menu" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__text">
+        <p class="hero__eyebrow" data-en="Ride the wave of connectivity" data-hi="कनेक्टिविटी की लहर पर सवार हों" data-mr="कनेक्टिव्हिटीच्या लाटेवर स्वार व्हा">Ride the wave of connectivity</p>
+        <h1 data-en="Where's your next journey?" data-hi="आपकी अगली यात्रा कहाँ है?" data-mr="तुमचा पुढचा प्रवास कुठे आहे?">Where's your next journey?</h1>
+        <p class="hero__sub" data-en="Search routes across Maharashtra and book in seconds." data-hi="महाराष्ट्र भर के मार्ग खोजें और सेकंडों में बुक करें।" data-mr="महाराष्ट्रभरचे मार्ग शोधा आणि काही सेकंदात बुक करा.">Search routes across Maharashtra and book in seconds.</p>
+      </div>
+
+      <form class="search-card" id="searchForm">
+        <div class="search-card__row search-card__row--swap">
+          <div class="field">
+            <label for="from" data-en="Leaving from" data-hi="कहाँ से" data-mr="कोठून">Leaving from</label>
+            <input type="text" id="from" placeholder="e.g. Pune" data-ph-en="e.g. Pune" data-ph-hi="जैसे पुणे" data-ph-mr="उदा. पुणे" required>
+          </div>
+          <button type="button" class="swap-btn" id="swapBtn" aria-label="Swap from and to">⇄</button>
+          <div class="field">
+            <label for="to" data-en="Going to" data-hi="कहाँ तक" data-mr="कोठे">Going to</label>
+            <input type="text" id="to" placeholder="e.g. Nashik" data-ph-en="e.g. Nashik" data-ph-hi="जैसे नासिक" data-ph-mr="उदा. नाशिक" required>
+          </div>
+        </div>
+        <div class="search-card__row">
+          <div class="field">
+            <label for="date" data-en="Date of travel" data-hi="यात्रा की तारीख" data-mr="प्रवासाची तारीख">Date of travel</label>
+            <input type="date" id="date" required>
+          </div>
+          <div class="field">
+            <label for="busType" data-en="Bus type" data-hi="बस का प्रकार" data-mr="बसचा प्रकार">Bus type</label>
+            <select id="busType">
+              <option data-en="Any" data-hi="कोई भी" data-mr="कोणताही">Any</option>
+              <option>Shivneri</option>
+              <option>Shivshahi</option>
+              <option data-en="Ordinary" data-hi="साधारण" data-mr="साधी">Ordinary</option>
+            </select>
+          </div>
+        </div>
+        <button type="submit" class="search-card__submit" data-en="Search buses" data-hi="बसें खोजें" data-mr="बस शोधा">Search buses</button>
+        <p class="error-msg" id="errorMsg" role="alert"></p>
+      </form>
+    </section>
+
+    <section class="quicklinks">
+      <h2 data-en="Quick links" data-hi="त्वरित लिंक" data-mr="जलद दुवे">Quick links</h2>
+      <div class="quicklinks__grid">
+        <a href="#" class="qcard">
+          <span class="qcard__icon">🎫</span>
+          <p data-en="Online booking" data-hi="ऑनलाइन बुकिंग" data-mr="ऑनलाईन बुकिंग">Online booking</p>
+        </a>
+        <a href="#" class="qcard">
+          <span class="qcard__icon">📱</span>
+          <p data-en="Mobile app" data-hi="मोबाइल ऐप" data-mr="मोबाईल अ‍ॅप">Mobile app</p>
+        </a>
+        <a href="#complaints" class="qcard">
+          <span class="qcard__icon">📋</span>
+          <p data-en="Complaints" data-hi="शिकायतें" data-mr="तक्रारी">Complaints</p>
+        </a>
+        <a href="#" class="qcard">
+          <span class="qcard__icon">📄</span>
+          <p data-en="Timetable PDF" data-hi="समय सारणी PDF" data-mr="वेळापत्रक PDF">Timetable PDF</p>
+        </a>
+      </div>
+    </section>
+
+    <section class="complaints" id="complaints">
+      <h2 data-en="Need help?" data-hi="सहायता चाहिए?" data-mr="मदत हवी आहे?">Need help?</h2>
+      <p class="complaints__sub" data-en="Pick the category that matches your issue." data-hi="अपनी समस्या से मेल खाने वाली श्रेणी चुनें।" data-mr="तुमच्या समस्येशी जुळणारी श्रेणी निवडा.">Pick the category that matches your issue.</p>
+      <div class="complaints__grid">
+        <div class="ccard">
+          <p class="ccard__title" data-en="Booking or app issue" data-hi="बुकिंग या ऐप समस्या" data-mr="बुकिंग किंवा अ‍ॅप समस्या">Booking or app issue</p>
+          <p class="ccard__detail">📞 7738087103</p>
+          <p class="ccard__detail">✉️ porssupportmsrtc@ebixcash.com</p>
+        </div>
+        <div class="ccard">
+          <p class="ccard__title" data-en="General complaint" data-hi="सामान्य शिकायत" data-mr="सर्वसाधारण तक्रार">General complaint</p>
+          <p class="ccard__detail">📞 1800 22 1250 <span data-en="(toll free)" data-hi="(टोल फ्री)" data-mr="(टोल फ्री)">(toll free)</span></p>
+        </div>
+        <div class="ccard">
+          <p class="ccard__title" data-en="Payment gateway issue" data-hi="भुगतान गेटवे समस्या" data-mr="पेमेंट गेटवे समस्या">Payment gateway issue</p>
+          <p class="ccard__detail">📞 0120-4456456</p>
+          <p class="ccard__detail">✉️ care@paytm.com</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p data-en="© 2026 Maharashtra State Road Transport Corporation — Redesign concept for TechTide 2026" data-hi="© 2026 महाराष्ट्र राज्य सड़क परिवहन निगम — TechTide 2026 के लिए रीडिज़ाइन संकल्पना" data-mr="© 2026 महाराष्ट्र राज्य मार्ग परिवहन महामंडळ — TechTide 2026 साठी रीडिझाइन संकल्पना">© 2026 Maharashtra State Road Transport Corporation — Redesign concept for TechTide 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
