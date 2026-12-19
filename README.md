@@ -15,3 +15,9 @@ A front-end UI redesign concept for the Maharashtra State Road Transport Corpora
 1. Clone or download the repository:
    ```bash
    git clone [https://github.com/roshnijadhav675-star/MSRTC-REDESIGN.git](https://github.com/roshnijadhav675-star/MSRTC-REDESIGN.git)
+
+   ## Live Demo
+
+- [MSRTC — Book your bus](https://roshnijadhav675-star.github.io/MSRTC-REDESIGN/)
+
+> **Disclaimer:** Front-end redesign concept for TechTide 2026 — not an official MSRTC booking portal.
